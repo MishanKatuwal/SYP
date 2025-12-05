@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - Karyam</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/job-details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Karyam</h1>
+                    </a>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="job-listing.html" class="active">Find Work</a></li>
+                        <li><a href="freelancers.html">Find Talent</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Log In</a>
+                    <a href="register.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Job Details Section -->
+    <section class="job-details-section">
+        <div class="container">
+            <div class="back-link">
+                <a href="job-listing.html"><i class="fas fa-arrow-left"></i> Back to Jobs</a>
+            </div>
+
+            <div class="job-details-content">
+                <!-- Main Content -->
+                <div class="job-details-main">
+                    <div class="job-header">
+                        <h1 id="job-title">Frontend Developer needed for E-commerce Website</h1>
+                        <div class="job-meta">
+                            <div class="job-meta-item">
+                                <i class="far fa-clock"></i>
+                                <span>Posted <span id="job-posted-date">March 15, 2025</span></span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span id="job-location">Remote</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fas fa-eye"></i>
+                                <span><span id="job-views">42</span> views</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fas fa-user-tie"></i>
+                                <span><span id="job-proposals">15</span> proposals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="job-overview">
+                        <div class="overview-card">
+                            <div class="overview-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="overview-content">
+                                <h3>Budget</h3>
+                                <p id="job-budget">$2,000 - $3,000</p>
+                            </div>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">
+                                <i class="far fa-clock"></i>
+                            </div>
+                            <div class="overview-content">
+                                <h3>Duration</h3>
+                                <p id="job-duration">2-3 weeks</p>
+                            </div>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">
+                                <i class="fas fa-signal"></i>
+                            </div>
+                            <div class="overview-content">
+                                <h3>Experience Level</h3>
+                                <p id="job-experience">Intermediate</p>
+                            </div>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="overview-content">
+                                <h3>Project Type</h3>
+                                <p id="job-type">Fixed Price</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="job-description">
+                        <h2>Job Description</h2>
+                        <div id="job-description-content">
+                            <p>We are looking for an experienced frontend developer to build a responsive e-commerce website using React.</p>
+                            
+                            <h3>Project Details:</h3>
+                            <ul>
+                                <li>Build a modern, responsive e-commerce website</li>
+                                <li>Implement user authentication and shopping cart functionality</li>
+                                <li>Integrate with our existing backend API</li>
+                                <li>Ensure cross-browser compatibility</li>
+                                <li>Optimize for performance and SEO</li>
+                            </ul>
+                            
+                            <h3>Requirements:</h3>
+                            <ul>
+                                <li>Strong experience with React and modern JavaScript</li>
+                                <li>Proficiency in CSS and responsive design</li>
+                                <li>Experience with e-commerce websites or similar projects</li>
+                                <li>Good understanding of web performance optimization</li>
+                                <li>Ability to write clean, maintainable code</li>
+                            </ul>
+                            
+                            <h3>Deliverables:</h3>
+                            <ul>
+                                <li>Complete frontend codebase with documentation</li>
+                                <li>Responsive design that works on mobile, tablet, and desktop</li>
+                                <li>Integration with backend API</li>
+                                <li>Testing and bug fixes</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="job-skills">
+                        <h2>Skills Required</h2>
+                        <div class="skills-list" id="job-skills-list">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">E-commerce</span>
+                        </div>
+                    </div>
+
+                    <div class="job-attachments">
+                        <h2>Attachments</h2>
+                        <div class="attachments-list" id="job-attachments-list">
+                            <div class="attachment-item">
+                                <div class="attachment-icon">
+                                    <i class="far fa-file-pdf"></i>
+                                </div>
+                                <div class="attachment-details">
+                                    <h3>Project Brief</h3>
+                                    <p>PDF, 2.4 MB</p>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">Download</a>
+                            </div>
+                            <div class="attachment-item">
+                                <div class="attachment-icon">
+                                    <i class="far fa-file-image"></i>
+                                </div>
+                                <div class="attachment-details">
+                                    <h3>Design Mockups</h3>
+                                    <p>ZIP, 8.7 MB</p>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">Download</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="job-activity">
+                        <h2>Activity on this job</h2>
+                        <div class="activity-stats">
+                            <div class="activity-stat">
+                                <h3>15</h3>
+                                <p>Proposals</p>
+                            </div>
+                            <div class="activity-stat">
+                                <h3>8</h3>
+                                <p>Interviewing</p>
+                            </div>
+                            <div class="activity-stat">
+                                <h3>$25-45</h3>
+                                <p>Avg Bid</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="job-details-sidebar">
+                    <div class="sidebar-card apply-card">
+                        <button class="btn btn-primary btn-block">Apply Now</button>
+                        <button class="btn btn-outline btn-block">
+                            <i class="far fa-bookmark"></i> Save Job
+                        </button>
+                    </div>
+
+                    <div class="sidebar-card client-card">
+                        <h2>About the Client</h2>
+                        <div class="client-info">
+                            <div class="client-name" id="client-name">TechSolutions Inc.</div>
+                            <div class="client-rating">
+                                <i class="fas fa-star"></i>
+                                <span id="client-rating">4.8</span>
+                                <span>(<span id="client-reviews">24</span> reviews)</span>
+                            </div>
+                            <div class="client-verification">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Payment Verified</span>
+                            </div>
+                        </div>
+                        <div class="client-details">
+                            <div class="client-detail">
+                                <div class="detail-label">Location</div>
+                                <div class="detail-value" id="client-location">United States</div>
+                            </div>
+                            <div class="client-detail">
+                                <div class="detail-label">Member Since</div>
+                                <div class="detail-value" id="client-member-since">January 2023</div>
+                            </div>
+                            <div class="client-detail">
+                                <div class="detail-label">Jobs Posted</div>
+                                <div class="detail-value" id="client-jobs-posted">15</div>
+                            </div>
+                            <div class="client-detail">
+                                <div class="detail-label">Hire Rate</div>
+                                <div class="detail-value" id="client-hire-rate">85%</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline btn-block">
+                            <i class="fas fa-comment"></i> Contact Client
+                        </button>
+                    </div>
+
+                    <div class="sidebar-card similar-jobs-card">
+                        <h2>Similar Jobs</h2>
+                        <div class="similar-jobs-list">
+                            <a href="job-details.html?id=6" class="similar-job-item">
+                                <h3>React Developer for Dashboard UI</h3>
+                                <div class="similar-job-budget">$1,500 - $2,500</div>
+                                <div class="similar-job-meta">
+                                    <span><i class="far fa-clock"></i> 2 weeks</span>
+                                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                                </div>
+                            </a>
+                            <a href="job-details.html?id=7" class="similar-job-item">
+                                <h3>Frontend Developer for SaaS Platform</h3>
+                                <div class="similar-job-budget">$3,000 - $5,000</div>
+                                <div class="similar-job-meta">
+                                    <span><i class="far fa-clock"></i> 1-2 months</span>
+                                    <span><i class="fas fa-signal"></i> Expert</span>
+                                </div>
+                            </a>
+                            <a href="job-details.html?id=8" class="similar-job-item">
+                                <h3>E-commerce Website Development</h3>
+                                <div class="similar-job-budget">$2,500 - $4,000</div>
+                                <div class="similar-job-meta">
+                                    <span><i class="far fa-clock"></i> 3-4 weeks</span>
+                                    <span><i class="fas fa-signal"></i> Intermediate</span>
+                                </div>
+                            </a>
+                        </div>
+                        <a href="job-listing.html" class="view-more">View More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h2>Karyam</h2>
+                    </div>
+                    <p>Connect with top freelancers and clients for your next project.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Clients</h3>
+                    <ul>
+                        <li><a href="how-it-works.html">How it Works</a></li>
+                        <li><a href="freelancers.html">Find Freelancers</a></li>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="client-resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Freelancers</h3>
+                    <ul>
+                        <li><a href="job-listing.html">Find Jobs</a></li>
+                        <li><a href="create-profile.html">Create Profile</a></li>
+                        <li><a href="freelancer-resources.html">Resources</a></li>
+                        <li><a href="success-stories.html">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Karyam. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <h1>Karyam</h1>
+            </div>
+            <div class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="job-listing.html">Find Work</a></li>
+                <li><a href="freelancers.html">Find Talent</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-auth-buttons">
+            <a href="login.html" class="btn btn-outline">Log In</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </div>
+
+    <script src="/javascript/main.js"></script>
+    <script src="/javascript/job-details.js"></script>
+</body>
+</html>

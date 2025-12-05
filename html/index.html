@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karyam - Find Work & Hire Talent</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Karyam</h1>
+                    </a>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="job-listing.html">Find Work</a></li>
+                        <li><a href="freelancers.html">Find Talent</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Log In</a>
+                    <a href="register.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Find the perfect <span>freelance</span> services for your business</h1>
+                    <p>Connect with talented professionals and get your projects done quickly and efficiently.</p>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for any service...">
+                        <button class="btn btn-primary">Search</button>
+                    </div>
+                    <div class="popular-searches">
+                        <span>Popular:</span>
+                        <a href="job-listing.html?category=web-development">Web Development</a>
+                        <a href="job-listing.html?category=design">Design</a>
+                        <a href="job-listing.html?category=writing">Writing</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-image.jpg" alt="Freelancers working">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="categories-grid">
+                <a href="job-listing.html?category=web-development" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>1,200+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=design" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Design & Creative</h3>
+                    <p>840+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=writing" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Writing & Translation</h3>
+                    <p>560+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=marketing" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Marketing</h3>
+                    <p>720+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=video" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video & Animation</h3>
+                    <p>480+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=music" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Music & Audio</h3>
+                    <p>320+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=programming" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Programming & Tech</h3>
+                    <p>950+ jobs</p>
+                </a>
+                <a href="job-listing.html?category=business" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business</h3>
+                    <p>630+ jobs</p>
+                </a>
+            </div>
+            <div class="view-all">
+                <a href="categories.html" class="btn btn-outline">View All Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs Section -->
+    <section class="featured-jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Jobs</h2>
+                <a href="job-listing.html" class="view-all-link">View All Jobs <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <h3 class="job-title"><a href="job-details.html?id=1">Frontend Developer needed for E-commerce Website</a></h3>
+                        <div class="job-budget">$2,000 - $3,000</div>
+                    </div>
+                    <div class="job-description">
+                        <p>Looking for an experienced frontend developer to build a responsive e-commerce website using React.</p>
+                    </div>
+                    <div class="job-meta">
+                        <div class="job-duration"><i class="far fa-clock"></i> 2-3 weeks</div>
+                        <div class="job-level"><i class="fas fa-signal"></i> Intermediate</div>
+                    </div>
+                    <div class="job-skills">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="client-info">
+                            <div class="client-name">TechSolutions Inc.</div>
+                            <div class="client-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8 (24 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="job-details.html?id=1" class="btn btn-sm btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <h3 class="job-title"><a href="job-details.html?id=2">Logo Design for New Fitness Brand</a></h3>
+                        <div class="job-budget">$300 - $500</div>
+                    </div>
+                    <div class="job-description">
+                        <p>Need a modern, clean logo design for a new fitness brand targeting young professionals.</p>
+                    </div>
+                    <div class="job-meta">
+                        <div class="job-duration"><i class="far fa-clock"></i> 1 week</div>
+                        <div class="job-level"><i class="fas fa-signal"></i> Intermediate</div>
+                    </div>
+                    <div class="job-skills">
+                        <span class="skill-tag">Logo Design</span>
+                        <span class="skill-tag">Branding</span>
+                        <span class="skill-tag">Adobe Illustrator</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="client-info">
+                            <div class="client-name">FitLife Brands</div>
+                            <div class="client-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (17 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="job-details.html?id=2" class="btn btn-sm btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <h3 class="job-title"><a href="job-details.html?id=3">Content Writer for Technology Blog</a></h3>
+                        <div class="job-budget">$50 - $100 per article</div>
+                    </div>
+                    <div class="job-description">
+                        <p>Seeking a skilled content writer to create engaging articles about the latest technology trends.</p>
+                    </div>
+                    <div class="job-meta">
+                        <div class="job-duration"><i class="far fa-clock"></i> Ongoing</div>
+                        <div class="job-level"><i class="fas fa-signal"></i> Intermediate</div>
+                    </div>
+                    <div class="job-skills">
+                        <span class="skill-tag">Content Writing</span>
+                        <span class="skill-tag">SEO</span>
+                        <span class="skill-tag">Technology</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="client-info">
+                            <div class="client-name">TechInsider</div>
+                            <div class="client-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7 (32 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="job-details.html?id=3" class="btn btn-sm btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <h3 class="job-title"><a href="job-details.html?id=4">Mobile App Development for iOS and Android</a></h3>
+                        <div class="job-budget">$5,000 - $8,000</div>
+                    </div>
+                    <div class="job-description">
+                        <p>Looking for a mobile developer to create a fitness tracking app for both iOS and Android platforms.</p>
+                    </div>
+                    <div class="job-meta">
+                        <div class="job-duration"><i class="far fa-clock"></i> 2-3 months</div>
+                        <div class="job-level"><i class="fas fa-signal"></i> Expert</div>
+                    </div>
+                    <div class="job-skills">
+                        <span class="skill-tag">Swift</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">Mobile Development</span>
+                        <span class="skill-tag">UI/UX</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="client-info">
+                            <div class="client-name">HealthTech Solutions</div>
+                            <div class="client-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6 (15 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="job-details.html?id=4" class="btn btn-sm btn-outline">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Karyam Works</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>1. Post a Job</h3>
+                    <p>Create a detailed job posting describing your project requirements and budget.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>2. Find Talent</h3>
+                    <p>Review proposals from freelancers and select the best match for your project.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>3. Collaborate</h3>
+                    <p>Work together through our platform, communicate, and complete your project.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>4. Payment</h3>
+                    <p>Release payment securely when you're satisfied with the work delivered.</p>
+                </div>
+            </div>
+            <div class="cta-container">
+                <a href="how-it-works.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Users Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I found an amazing developer within hours of posting my job. The quality of work was outstanding and the entire process was smooth and efficient."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonial-1.jpg" alt="Sarah Johnson" class="author-image">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a freelancer, Karyam has helped me connect with clients worldwide and grow my business. The platform is intuitive and the payment system is secure and reliable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonial-2.jpg" alt="David Chen" class="author-image">
+                        <div class="author-info">
+                            <h4>David Chen</h4>
+                            <p>UX Designer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The talent pool on Karyam is exceptional. I've completed multiple projects and always found skilled professionals who deliver high-quality work on time."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonial-3.jpg" alt="Michael Rodriguez" class="author-image">
+                        <div class="author-info">
+                            <h4>Michael Rodriguez</h4>
+                            <p>Startup Founder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Freelancers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5K+</div>
+                    <div class="stat-label">Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">25K+</div>
+                    <div class="stat-label">Jobs Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">$15M+</div>
+                    <div class="stat-label">Paid to Freelancers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to get started?</h2>
+                <p>Join thousands of clients and freelancers who are already using our platform to collaborate on amazing projects.</p>
+                <div class="cta-buttons">
+                    <a href="register.html?type=freelancer" class="btn btn-primary">Find Work</a>
+                    <a href="register.html?type=client" class="btn btn-secondary">Hire Talent</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h2>Karyam</h2>
+                    </div>
+                    <p>Connect with top freelancers and clients for your next project.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Clients</h3>
+                    <ul>
+                        <li><a href="how-it-works.html">How it Works</a></li>
+                        <li><a href="freelancers.html">Find Freelancers</a></li>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="client-resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Freelancers</h3>
+                    <ul>
+                        <li><a href="job-listing.html">Find Jobs</a></li>
+                        <li><a href="create-profile.html">Create Profile</a></li>
+                        <li><a href="freelancer-resources.html">Resources</a></li>
+                        <li><a href="success-stories.html">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Karyam. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <h1>Karyam</h1>
+            </div>
+            <div class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="job-listing.html">Find Work</a></li>
+                <li><a href="freelancers.html">Find Talent</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-auth-buttons">
+            <a href="login.html" class="btn btn-outline">Log In</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </div>
+
+    <script src="/javascript/main.js"></script>
+    <script src="/javascript/home.js"></script>
+</body>
+</html>
